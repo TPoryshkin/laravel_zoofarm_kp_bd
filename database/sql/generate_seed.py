@@ -89,7 +89,7 @@ sup=[(1,'ТОВ «Агрокорм-Харків»','+380577001122','м. Харк
 ins('supplier',['id','name','phone','address'],sup)
 fsup={1:2,2:2,3:3,4:4,5:1,6:1,7:4,8:4,9:4,10:1,11:5,12:5,13:4}
 ins('users',['name','email','password','role','created_at','updated_at'],[
-('Адміністратор','admin@zoofarm.ua','$2y$10$UZSZGEMC0iN58G/AEQrU5eECtoe4YR8O7.KG1eIpf7VquW8Ff4IuK','admin',dt.datetime(2026,9,1,9),dt.datetime(2026,9,1,9)),
+('Мельник В. О.','admin@zoofarm.ua','$2y$10$UZSZGEMC0iN58G/AEQrU5eECtoe4YR8O7.KG1eIpf7VquW8Ff4IuK','admin',dt.datetime(2026,9,1,9),dt.datetime(2026,9,1,9)),
 ('Іваненко О. П.','zootech@zoofarm.ua','$2y$10$dAuKVGfeUsWolgz7S9pjKOcJbRG.G05qixX34pXK6Fek/Xx.2topO','zootechnician',dt.datetime(2026,9,1,9),dt.datetime(2026,9,1,9)),
 ('Гість','guest@zoofarm.ua','$2y$10$R/jueFVeywpTHyiLanVxHOJ0Yum7PuyY.0yVNqpy1C57rIR5PcwmO','viewer',dt.datetime(2026,9,1,9),dt.datetime(2026,9,1,9))])
 

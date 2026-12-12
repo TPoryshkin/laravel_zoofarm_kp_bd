@@ -120,6 +120,7 @@ GRANT ALL PRIVILEGES ON zoofarm.* TO 'zoo_admin'@'localhost' WITH GRANT OPTION;
 GRANT ALL PRIVILEGES ON zoofarm_secure.* TO 'zoo_admin'@'localhost';
 GRANT ALL PRIVILEGES ON zoofarm_backup.* TO 'zoo_admin'@'localhost';
 GRANT CREATE USER, CREATE ROLE, DROP ROLE, EVENT, PROCESS, RELOAD ON *.* TO 'zoo_admin'@'localhost';
+GRANT SELECT ON mysql.* TO 'zoo_admin'@'localhost';
 GRANT zoo_role_reader, zoo_role_writer, zoo_role_operator TO 'zoo_admin'@'localhost' WITH ADMIN OPTION;
 
 -- Користувач, що може тільки читати дані

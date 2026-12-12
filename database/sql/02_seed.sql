@@ -108,7 +108,7 @@ INSERT INTO supplier (id,name,phone,address) VALUES
 (4,'ПП «Зерно Слобожанщини»','+380574556677','м. Мерефа, вул. Дніпровська, 40'),
 (5,'ТОВ «ВетФарм-Україна»','+380442223344','м. Київ, просп. Перемоги, 67');
 INSERT INTO users (name,email,password,role,created_at,updated_at) VALUES
-('Адміністратор','admin@zoofarm.ua','$2y$10$UZSZGEMC0iN58G/AEQrU5eECtoe4YR8O7.KG1eIpf7VquW8Ff4IuK','admin','2026-09-01 09:00:00','2026-09-01 09:00:00'),
+('Мельник В. О.','admin@zoofarm.ua','$2y$10$UZSZGEMC0iN58G/AEQrU5eECtoe4YR8O7.KG1eIpf7VquW8Ff4IuK','admin','2026-09-01 09:00:00','2026-09-01 09:00:00'),
 ('Іваненко О. П.','zootech@zoofarm.ua','$2y$10$dAuKVGfeUsWolgz7S9pjKOcJbRG.G05qixX34pXK6Fek/Xx.2topO','zootechnician','2026-09-01 09:00:00','2026-09-01 09:00:00'),
 ('Гість','guest@zoofarm.ua','$2y$10$R/jueFVeywpTHyiLanVxHOJ0Yum7PuyY.0yVNqpy1C57rIR5PcwmO','viewer','2026-09-01 09:00:00','2026-09-01 09:00:00');
 INSERT INTO animal (id,name,taxon_id,room_id,sex,birth_date,arrival_date,weight,color,status,notes) VALUES
