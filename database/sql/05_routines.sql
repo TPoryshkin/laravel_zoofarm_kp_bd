@@ -8,7 +8,7 @@ FOR EACH ROW
 BEGIN
   IF NEW.stock_qty <> OLD.stock_qty THEN
     INSERT INTO feed_stock_log (feed_id, old_qty, new_qty, reason, db_user, logged_at)
-    VALUES (NEW.id, OLD.stock_qty, NEW.stock_qty, 'зміна залишку', CURRENT_USER(), NOW());
+    VALUES (NEW.id, OLD.stock_qty, NEW.stock_qty, 'зміна залишку', USER(), NOW());
   END IF;
 END $$
 
